@@ -1,0 +1,714 @@
+[
+  {
+    "curve": "pallas",
+    "name": "x=zero,sign=0",
+    "encoding": "0000000000000000000000000000000000000000000000000000000000000000",
+    "valid": true,
+    "identity": true
+  },
+  {
+    "curve": "pallas",
+    "name": "x=zero,sign=1",
+    "encoding": "0000000000000000000000000000000000000000000000000000000000000080",
+    "valid": false,
+    "reason": "not_on_curve"
+  },
+  {
+    "curve": "pallas",
+    "name": "x=one,sign=0",
+    "encoding": "0100000000000000000000000000000000000000000000000000000000000000",
+    "valid": true,
+    "coordinates": [
+      "0100000000000000000000000000000000000000000000000000000000000000",
+      "46d51235c9b65d7faab10fd6273de192ab11879c0f5620ac836cedf55c4a8b24"
+    ]
+  },
+  {
+    "curve": "pallas",
+    "name": "x=one,sign=1",
+    "encoding": "0100000000000000000000000000000000000000000000000000000000000080",
+    "valid": true,
+    "coordinates": [
+      "0100000000000000000000000000000000000000000000000000000000000000",
+      "bb2aedca237acf1971473d33d45b658f54ee7863f0a9df537c93120aa3b5741b"
+    ]
+  },
+  {
+    "curve": "pallas",
+    "name": "x=two,sign=0",
+    "encoding": "0200000000000000000000000000000000000000000000000000000000000000",
+    "valid": false,
+    "reason": "not_on_curve"
+  },
+  {
+    "curve": "pallas",
+    "name": "x=two,sign=1",
+    "encoding": "0200000000000000000000000000000000000000000000000000000000000080",
+    "valid": false,
+    "reason": "not_on_curve"
+  },
+  {
+    "curve": "pallas",
+    "name": "x=modulus_minus_1,sign=0",
+    "encoding": "00000000ed302d991bf94c09fc98462200000000000000000000000000000040",
+    "valid": true,
+    "coordinates": [
+      "00000000ed302d991bf94c09fc98462200000000000000000000000000000040",
+      "0200000000000000000000000000000000000000000000000000000000000000"
+    ]
+  },
+  {
+    "curve": "pallas",
+    "name": "x=modulus_minus_1,sign=1",
+    "encoding": "00000000ed302d991bf94c09fc984622000000000000000000000000000000c0",
+    "valid": true,
+    "coordinates": [
+      "00000000ed302d991bf94c09fc98462200000000000000000000000000000040",
+      "ffffffffec302d991bf94c09fc98462200000000000000000000000000000040"
+    ]
+  },
+  {
+    "curve": "pallas",
+    "name": "x=modulus,sign=0",
+    "encoding": "01000000ed302d991bf94c09fc98462200000000000000000000000000000040",
+    "valid": false,
+    "reason": "non_canonical_coordinate"
+  },
+  {
+    "curve": "pallas",
+    "name": "x=modulus,sign=1",
+    "encoding": "01000000ed302d991bf94c09fc984622000000000000000000000000000000c0",
+    "valid": false,
+    "reason": "non_canonical_coordinate"
+  },
+  {
+    "curve": "pallas",
+    "name": "x=modulus_plus_1,sign=0",
+    "encoding": "02000000ed302d991bf94c09fc98462200000000000000000000000000000040",
+    "valid": false,
+    "reason": "non_canonical_coordinate"
+  },
+  {
+    "curve": "pallas",
+    "name": "x=modulus_plus_1,sign=1",
+    "encoding": "02000000ed302d991bf94c09fc984622000000000000000000000000000000c0",
+    "valid": false,
+    "reason": "non_canonical_coordinate"
+  },
+  {
+    "curve": "pallas",
+    "name": "x=all_ones_255_bits,sign=0",
+    "encoding": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "valid": false,
+    "reason": "non_canonical_coordinate"
+  },
+  {
+    "curve": "pallas",
+    "name": "x=all_ones_255_bits,sign=1",
+    "encoding": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "valid": false,
+    "reason": "non_canonical_coordinate"
+  },
+  {
+    "curve": "pallas",
+    "name": "x=modulus_minus_1_half,sign=0",
+    "encoding": "00000080769896cc8d7ca6047e4c231100000000000000000000000000000020",
+    "valid": false,
+    "reason": "not_on_curve"
+  },
+  {
+    "curve": "pallas",
+    "name": "x=modulus_minus_1_half,sign=1",
+    "encoding": "00000080769896cc8d7ca6047e4c2311000000000000000000000000000000a0",
+    "valid": false,
+    "reason": "not_on_curve"
+  },
+  {
+    "curve": "pallas",
+    "name": "generator_times_1",
+    "encoding": "00000000ed302d991bf94c09fc98462200000000000000000000000000000040",
+    "valid": true,
+    "coordinates": [
+      "00000000ed302d991bf94c09fc98462200000000000000000000000000000040",
+      "0200000000000000000000000000000000000000000000000000000000000000"
+    ]
+  },
+  {
+    "curve": "pallas",
+    "name": "generator_times_1_sign_flipped",
+    "encoding": "00000000ed302d991bf94c09fc984622000000000000000000000000000000c0",
+    "valid": true,
+    "coordinates": [
+      "00000000ed302d991bf94c09fc98462200000000000000000000000000000040",
+      "ffffffffec302d991bf94c09fc98462200000000000000000000000000000040"
+    ]
+  },
+  {
+    "curve": "pallas",
+    "name": "generator_times_2",
+    "encoding": "030000b067c50313fcac1144eee2fe0e0000000000000000000000000000001c",
+    "valid": true,
+    "coordinates": [
+      "030000b067c50313fcac1144eee2fe0e0000000000000000000000000000001c",
+      "fcffff3bdf5cea8a5eb73f56c96e07170000000000000000000000000000002b"
+    ]
+  },
+  {
+    "curve": "pallas",
+    "name": "generator_times_2_sign_flipped",
+    "encoding": "030000b067c50313fcac1144eee2fe0e0000000000000000000000000000009c",
+    "valid": true,
+    "coordinates": [
+      "030000b067c50313fcac1144eee2fe0e0000000000000000000000000000001c",
+      "050000c40dd4420ebd410db3322a3f0b00000000000000000000000000000015"
+    ]
+  },
+  {
+    "curve": "pallas",
+    "name": "generator_times_3",
+    "encoding": "63d232eb3b8af0b75cfcf55ade47f6ff4cdf4e47a7454cb8ed67a9ba6f56e788",
+    "valid": true,
+    "coordinates": [
+      "63d232eb3b8af0b75cfcf55ade47f6ff4cdf4e47a7454cb8ed67a9ba6f56e708",
+      "c587eb177bfb7f18f12d14de189ec8c7cbf05e1f4ad39738f4e082c14c0a1d30"
+    ]
+  },
+  {
+    "curve": "pallas",
+    "name": "generator_times_3_sign_flipped",
+    "encoding": "63d232eb3b8af0b75cfcf55ade47f6ff4cdf4e47a7454cb8ed67a9ba6f56e708",
+    "valid": true,
+    "coordinates": [
+      "63d232eb3b8af0b75cfcf55ade47f6ff4cdf4e47a7454cb8ed67a9ba6f56e708",
+      "3c7814e87135ad802acb382be3fa7d5a340fa1e0b52c68c70b1f7d3eb3f5e20f"
+    ]
+  },
+  {
+    "curve": "pallas",
+    "name": "generator_times_4",
+    "encoding": "fc86bc8efbbcb878f49427618b6940409b9157e3d777a4c4c0514a8e0d92db18",
+    "valid": true,
+    "coordinates": [
+      "fc86bc8efbbcb878f49427618b6940409b9157e3d777a4c4c0514a8e0d92db18",
+      "a26cf492cb01a9c29150bad7a703159a9a62ea971b6ef4cb5a6fbda9914e700d"
+    ]
+  },
+  {
+    "curve": "pallas",
+    "name": "generator_times_4_sign_flipped",
+    "encoding": "fc86bc8efbbcb878f49427618b6940409b9157e3d777a4c4c0514a8e0d92db98",
+    "valid": true,
+    "coordinates": [
+      "fc86bc8efbbcb878f49427618b6940409b9157e3d777a4c4c0514a8e0d92db18",
+      "5f930b6d212f84d689a8923154953188659d1568e4910b34a59042566eb18f32"
+    ]
+  },
+  {
+    "curve": "vesta",
+    "name": "x=zero,sign=0",
+    "encoding": "0000000000000000000000000000000000000000000000000000000000000000",
+    "valid": true,
+    "identity": true
+  },
+  {
+    "curve": "vesta",
+    "name": "x=zero,sign=1",
+    "encoding": "0000000000000000000000000000000000000000000000000000000000000080",
+    "valid": false,
+    "reason": "not_on_curve"
+  },
+  {
+    "curve": "vesta",
+    "name": "x=one,sign=0",
+    "encoding": "0100000000000000000000000000000000000000000000000000000000000000",
+    "valid": true,
+    "coordinates": [
+      "0100000000000000000000000000000000000000000000000000000000000000",
+      "626a27b0b989434e0ca28b297f3aceac4c7589ae3a4eb6136bae22a96e664319"
+    ]
+  },
+  {
+    "curve": "vesta",
+    "name": "x=one,sign=1",
+    "encoding": "0100000000000000000000000000000000000000000000000000000000000080",
+    "valid": true,
+    "coordinates": [
+      "0100000000000000000000000000000000000000000000000000000000000000",
+      "9f95d84f6761033ed10609e07c5e7875b38a7651c5b149ec9451dd569199bc26"
+    ]
+  },
+  {
+    "curve": "vesta",
+    "name": "x=two,sign=0",
+    "encoding": "0200000000000000000000000000000000000000000000000000000000000000",
+    "valid": false,
+    "reason": "not_on_curve"
+  },
+  {
+    "curve": "vesta",
+    "name": "x=two,sign=1",
+    "encoding": "0200000000000000000000000000000000000000000000000000000000000080",
+    "valid": false,
+    "reason": "not_on_curve"
+  },
+  {
+    "curve": "vesta",
+    "name": "x=modulus_minus_1,sign=0",
+    "encoding": "0000000021eb468cdda89409fc98462200000000000000000000000000000040",
+    "valid": true,
+    "coordinates": [
+      "0000000021eb468cdda89409fc98462200000000000000000000000000000040",
+      "0200000000000000000000000000000000000000000000000000000000000000"
+    ]
+  },
+  {
+    "curve": "vesta",
+    "name": "x=modulus_minus_1,sign=1",
+    "encoding": "0000000021eb468cdda89409fc984622000000000000000000000000000000c0",
+    "valid": true,
+    "coordinates": [
+      "0000000021eb468cdda89409fc98462200000000000000000000000000000040",
+      "ffffffff20eb468cdda89409fc98462200000000000000000000000000000040"
+    ]
+  },
+  {
+    "curve": "vesta",
+    "name": "x=modulus,sign=0",
+    "encoding": "0100000021eb468cdda89409fc98462200000000000000000000000000000040",
+    "valid": false,
+    "reason": "non_canonical_coordinate"
+  },
+  {
+    "curve": "vesta",
+    "name": "x=modulus,sign=1",
+    "encoding": "0100000021eb468cdda89409fc984622000000000000000000000000000000c0",
+    "valid": false,
+    "reason": "non_canonical_coordinate"
+  },
+  {
+    "curve": "vesta",
+    "name": "x=modulus_plus_1,sign=0",
+    "encoding": "0200000021eb468cdda89409fc98462200000000000000000000000000000040",
+    "valid": false,
+    "reason": "non_canonical_coordinate"
+  },
+  {
+    "curve": "vesta",
+    "name": "x=modulus_plus_1,sign=1",
+    "encoding": "0200000021eb468cdda89409fc984622000000000000000000000000000000c0",
+    "valid": false,
+    "reason": "non_canonical_coordinate"
+  },
+  {
+    "curve": "vesta",
+    "name": "x=all_ones_255_bits,sign=0",
+    "encoding": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "valid": false,
+    "reason": "non_canonical_coordinate"
+  },
+  {
+    "curve": "vesta",
+    "name": "x=all_ones_255_bits,sign=1",
+    "encoding": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "valid": false,
+    "reason": "non_canonical_coordinate"
+  },
+  {
+    "curve": "vesta",
+    "name": "x=modulus_minus_1_half,sign=0",
+    "encoding": "00000080907523c66e54ca047e4c231100000000000000000000000000000020",
+    "valid": false,
+    "reason": "not_on_curve"
+  },
+  {
+    "curve": "vesta",
+    "name": "x=modulus_minus_1_half,sign=1",
+    "encoding": "00000080907523c66e54ca047e4c2311000000000000000000000000000000a0",
+    "valid": false,
+    "reason": "not_on_curve"
+  },
+  {
+    "curve": "vesta",
+    "name": "generator_times_1",
+    "encoding": "0000000021eb468cdda89409fc98462200000000000000000000000000000040",
+    "valid": true,
+    "coordinates": [
+      "0000000021eb468cdda89409fc98462200000000000000000000000000000040",
+      "0200000000000000000000000000000000000000000000000000000000000000"
+    ]
+  },
+  {
+    "curve": "vesta",
+    "name": "generator_times_2",
+    "encoding": "03000070de065fede0093144eee2fe0e0000000000000000000000000000001c",
+    "valid": true,
+    "coordinates": [
+      "03000070de065fede0093144eee2fe0e0000000000000000000000000000001c",
+      "fcffff2bfaa53fda74e16f56c96e07170000000000000000000000000000002b"
+    ]
+  },
+  {
+    "curve": "vesta",
+    "name": "generator_times_3",
+    "encoding": "5fce556feb6fee5a15560ddabae10224b026a5d0281af4c613955c39a8797837",
+    "valid": true,
+    "coordinates": [
+      "5fce556feb6fee5a15560ddabae10224b026a5d0281af4c613955c39a8797837",
+      "8630e54afc83bde7592abcce4ad9457b476208f7beae3b71164d9a11f2ad0620"
+    ]
+  },
+  {
+    "curve": "vesta",
+    "name": "generator_times_4",
+    "encoding": "f79037a77e26a2c0794dc326d866c664616499c064073a8f8ebf3080297be5ab",
+    "valid": true,
+    "coordinates": [
+      "f79037a77e26a2c0794dc326d866c664616499c064073a8f8ebf3080297be52b",
+      "9141f55fea0a7c8cd8873f438d3fab6d106ea20c7bafa5076337db189c507f25"
+    ]
+  },
+  {
+    "curve": "jubjub",
+    "name": "x=zero,sign=0",
+    "encoding": "0000000000000000000000000000000000000000000000000000000000000000",
+    "valid": true,
+    "valid_pre_zip216": true,
+    "coordinates": [
+      "000000000000010000000376020003ecd0040376cecc518d0000000000000000",
+      "0000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "x=zero,sign=1",
+    "encoding": "0000000000000000000000000000000000000000000000000000000000000080",
+    "valid": true,
+    "valid_pre_zip216": true,
+    "coordinates": [
+      "01000000fffffefffe5bfb8900a4ba6734d39e93390be8a5477d9d2953a7ed73",
+      "0000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "x=one,sign=0",
+    "encoding": "0100000000000000000000000000000000000000000000000000000000000000",
+    "valid": true,
+    "valid_pre_zip216": true,
+    "coordinates": [
+      "0000000000000000000000000000000000000000000000000000000000000000",
+      "0100000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "x=one,sign=1",
+    "encoding": "0100000000000000000000000000000000000000000000000000000000000080",
+    "valid": false,
+    "valid_pre_zip216": true,
+    "reason": "non_canonical_sign",
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "x=two,sign=0",
+    "encoding": "0200000000000000000000000000000000000000000000000000000000000000",
+    "valid": false,
+    "valid_pre_zip216": false,
+    "reason": "not_on_curve"
+  },
+  {
+    "curve": "jubjub",
+    "name": "x=two,sign=1",
+    "encoding": "0200000000000000000000000000000000000000000000000000000000000080",
+    "valid": false,
+    "valid_pre_zip216": false,
+    "reason": "not_on_curve"
+  },
+  {
+    "curve": "jubjub",
+    "name": "x=modulus_minus_1,sign=0",
+    "encoding": "00000000fffffffffe5bfeff02a4bd5305d8a10908d83933487d9d2953a7ed73",
+    "valid": true,
+    "valid_pre_zip216": true,
+    "coordinates": [
+      "0000000000000000000000000000000000000000000000000000000000000000",
+      "00000000fffffffffe5bfeff02a4bd5305d8a10908d83933487d9d2953a7ed73"
+    ],
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "x=modulus_minus_1,sign=1",
+    "encoding": "00000000fffffffffe5bfeff02a4bd5305d8a10908d83933487d9d2953a7edf3",
+    "valid": false,
+    "valid_pre_zip216": true,
+    "reason": "non_canonical_sign",
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "x=modulus,sign=0",
+    "encoding": "01000000fffffffffe5bfeff02a4bd5305d8a10908d83933487d9d2953a7ed73",
+    "valid": false,
+    "valid_pre_zip216": false,
+    "reason": "non_canonical_coordinate"
+  },
+  {
+    "curve": "jubjub",
+    "name": "x=modulus,sign=1",
+    "encoding": "01000000fffffffffe5bfeff02a4bd5305d8a10908d83933487d9d2953a7edf3",
+    "valid": false,
+    "valid_pre_zip216": false,
+    "reason": "non_canonical_coordinate"
+  },
+  {
+    "curve": "jubjub",
+    "name": "x=modulus_plus_1,sign=0",
+    "encoding": "02000000fffffffffe5bfeff02a4bd5305d8a10908d83933487d9d2953a7ed73",
+    "valid": false,
+    "valid_pre_zip216": false,
+    "reason": "non_canonical_coordinate"
+  },
+  {
+    "curve": "jubjub",
+    "name": "x=modulus_plus_1,sign=1",
+    "encoding": "02000000fffffffffe5bfeff02a4bd5305d8a10908d83933487d9d2953a7edf3",
+    "valid": false,
+    "valid_pre_zip216": false,
+    "reason": "non_canonical_coordinate"
+  },
+  {
+    "curve": "jubjub",
+    "name": "x=all_ones_255_bits,sign=0",
+    "encoding": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "valid": false,
+    "valid_pre_zip216": false,
+    "reason": "non_canonical_coordinate"
+  },
+  {
+    "curve": "jubjub",
+    "name": "x=all_ones_255_bits,sign=1",
+    "encoding": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "valid": false,
+    "valid_pre_zip216": false,
+    "reason": "non_canonical_coordinate"
+  },
+  {
+    "curve": "jubjub",
+    "name": "x=modulus_minus_1_half,sign=0",
+    "encoding": "00000080ffffff7fff2dff7f01d2dea902ecd00404ec9c19a4bece94a9d3f639",
+    "valid": false,
+    "valid_pre_zip216": false,
+    "reason": "not_on_curve"
+  },
+  {
+    "curve": "jubjub",
+    "name": "x=modulus_minus_1_half,sign=1",
+    "encoding": "00000080ffffff7fff2dff7f01d2dea902ecd00404ec9c19a4bece94a9d3f6b9",
+    "valid": false,
+    "valid_pre_zip216": false,
+    "reason": "not_on_curve"
+  },
+  {
+    "curve": "jubjub",
+    "name": "torsion_0",
+    "encoding": "0100000000000000000000000000000000000000000000000000000000000000",
+    "valid": true,
+    "valid_pre_zip216": true,
+    "coordinates": [
+      "0000000000000000000000000000000000000000000000000000000000000000",
+      "0100000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "torsion_0_sign_flipped",
+    "encoding": "0100000000000000000000000000000000000000000000000000000000000080",
+    "valid": false,
+    "valid_pre_zip216": true,
+    "reason": "non_canonical_sign",
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "torsion_1",
+    "encoding": "dd96f4ef68200dffa1a484f390ee069166724dad3530a1162e986619b2bd5849",
+    "valid": true,
+    "valid_pre_zip216": true,
+    "coordinates": [
+      "bef2dfd88595d1267cd64fc23e8919d933bf3b6881f78e48d403ff6e1ac81802",
+      "dd96f4ef68200dffa1a484f390ee069166724dad3530a1162e986619b2bd5849"
+    ],
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "torsion_1_sign_flipped",
+    "encoding": "dd96f4ef68200dffa1a484f390ee069166724dad3530a1162e986619b2bd58c9",
+    "valid": true,
+    "valid_pre_zip216": true,
+    "coordinates": [
+      "430d2027796a2ed98285ae3dc41aa47ad11866a186e0aaea73799eba38dfd471",
+      "dd96f4ef68200dffa1a484f390ee069166724dad3530a1162e986619b2bd5849"
+    ],
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "torsion_2",
+    "encoding": "0000000000000000000000000000000000000000000000000000000000000000",
+    "valid": true,
+    "valid_pre_zip216": true,
+    "coordinates": [
+      "000000000000010000000376020003ecd0040376cecc518d0000000000000000",
+      "0000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "torsion_2_sign_flipped",
+    "encoding": "0000000000000000000000000000000000000000000000000000000000000080",
+    "valid": true,
+    "valid_pre_zip216": true,
+    "coordinates": [
+      "01000000fffffefffe5bfb8900a4ba6734d39e93390be8a5477d9d2953a7ed73",
+      "0000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "torsion_3",
+    "encoding": "24690b1096dff2005db7790c72b5b6c29e65545cd2a7981c1ae53610a1e9942a",
+    "valid": true,
+    "valid_pre_zip216": true,
+    "coordinates": [
+      "bef2dfd88595d1267cd64fc23e8919d933bf3b6881f78e48d403ff6e1ac81802",
+      "24690b1096dff2005db7790c72b5b6c29e65545cd2a7981c1ae53610a1e9942a"
+    ],
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "torsion_3_sign_flipped",
+    "encoding": "24690b1096dff2005db7790c72b5b6c29e65545cd2a7981c1ae53610a1e994aa",
+    "valid": true,
+    "valid_pre_zip216": true,
+    "coordinates": [
+      "430d2027796a2ed98285ae3dc41aa47ad11866a186e0aaea73799eba38dfd471",
+      "24690b1096dff2005db7790c72b5b6c29e65545cd2a7981c1ae53610a1e9942a"
+    ],
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "torsion_4",
+    "encoding": "00000000fffffffffe5bfeff02a4bd5305d8a10908d83933487d9d2953a7ed73",
+    "valid": true,
+    "valid_pre_zip216": true,
+    "coordinates": [
+      "0000000000000000000000000000000000000000000000000000000000000000",
+      "00000000fffffffffe5bfeff02a4bd5305d8a10908d83933487d9d2953a7ed73"
+    ],
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "torsion_4_sign_flipped",
+    "encoding": "00000000fffffffffe5bfeff02a4bd5305d8a10908d83933487d9d2953a7edf3",
+    "valid": false,
+    "valid_pre_zip216": true,
+    "reason": "non_canonical_sign",
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "torsion_5",
+    "encoding": "24690b1096dff2005db7790c72b5b6c29e65545cd2a7981c1ae53610a1e994aa",
+    "valid": true,
+    "valid_pre_zip216": true,
+    "coordinates": [
+      "430d2027796a2ed98285ae3dc41aa47ad11866a186e0aaea73799eba38dfd471",
+      "24690b1096dff2005db7790c72b5b6c29e65545cd2a7981c1ae53610a1e9942a"
+    ],
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "torsion_5_sign_flipped",
+    "encoding": "24690b1096dff2005db7790c72b5b6c29e65545cd2a7981c1ae53610a1e9942a",
+    "valid": true,
+    "valid_pre_zip216": true,
+    "coordinates": [
+      "bef2dfd88595d1267cd64fc23e8919d933bf3b6881f78e48d403ff6e1ac81802",
+      "24690b1096dff2005db7790c72b5b6c29e65545cd2a7981c1ae53610a1e9942a"
+    ],
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "torsion_6",
+    "encoding": "0000000000000000000000000000000000000000000000000000000000000080",
+    "valid": true,
+    "valid_pre_zip216": true,
+    "coordinates": [
+      "01000000fffffefffe5bfb8900a4ba6734d39e93390be8a5477d9d2953a7ed73",
+      "0000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "torsion_6_sign_flipped",
+    "encoding": "0000000000000000000000000000000000000000000000000000000000000000",
+    "valid": true,
+    "valid_pre_zip216": true,
+    "coordinates": [
+      "000000000000010000000376020003ecd0040376cecc518d0000000000000000",
+      "0000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "torsion_7",
+    "encoding": "dd96f4ef68200dffa1a484f390ee069166724dad3530a1162e986619b2bd58c9",
+    "valid": true,
+    "valid_pre_zip216": true,
+    "coordinates": [
+      "430d2027796a2ed98285ae3dc41aa47ad11866a186e0aaea73799eba38dfd471",
+      "dd96f4ef68200dffa1a484f390ee069166724dad3530a1162e986619b2bd5849"
+    ],
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "torsion_7_sign_flipped",
+    "encoding": "dd96f4ef68200dffa1a484f390ee069166724dad3530a1162e986619b2bd5849",
+    "valid": true,
+    "valid_pre_zip216": true,
+    "coordinates": [
+      "bef2dfd88595d1267cd64fc23e8919d933bf3b6881f78e48d403ff6e1ac81802",
+      "dd96f4ef68200dffa1a484f390ee069166724dad3530a1162e986619b2bd5849"
+    ],
+    "small_order": true
+  },
+  {
+    "curve": "jubjub",
+    "name": "subgroup_generator",
+    "encoding": "cb550cd538ea0cc1138480408e6eaab9b36c613f0dd3f7784fdb6eea837b13d7",
+    "valid": true,
+    "valid_pre_zip216": true,
+    "coordinates": [
+      "e56fd518a3fe2d515f37be7f655c3104eef572b1e37ed35ea31c123a67c4a53e",
+      "cb550cd538ea0cc1138480408e6eaab9b36c613f0dd3f7784fdb6eea837b1357"
+    ],
+    "small_order": false
+  }
+]

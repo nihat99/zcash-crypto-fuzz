@@ -1,0 +1,34 @@
+[package]
+name = "zcash-crypto-fuzz-targets"
+version = "0.0.0"
+publish = false
+edition = "2021"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+arbitrary = "1"
+zcash-crypto-fuzz = { path = ".." }
+
+[workspace]
+members = ["."]
+
+[[bin]]
+name = "point_decode"
+path = "fuzz_targets/point_decode.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "field_decode"
+path = "fuzz_targets/field_decode.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "redsig_batch"
+path = "fuzz_targets/redsig_batch.rs"
+test = false
+doc = false

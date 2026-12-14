@@ -1,0 +1,37 @@
+[package]
+name = "zcash-crypto-fuzz"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT"
+description = "Differential fuzzing harnesses and edge-case test vectors for Zcash cryptographic primitives"
+
+[dependencies]
+# Implementations under test (same major versions as librustzcash, Dec 2026)
+pasta_curves = "0.6"
+jubjub = "0.11"
+reddsa = "0.6"
+group = "0.14"
+ff = "0.14"
+subtle = "2"
+blake2b_simd = "1"
+rand_core = "0.10"
+rand_chacha = "0.10"
+# Independent oracle: spec-derived decoders on arkworks fields
+ark-ff = "0.6"
+ark-pallas = "0.6"
+ark-vesta = "0.6"
+ark-ed-on-bls12-381 = "0.6"
+num-bigint = "0.4"
+arbitrary = { version = "1", features = ["derive"] }
+hex = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+jubjub = "0.11"
+rand = "0.10"
+
+[workspace]
+members = ["."]
+exclude = ["fuzz"]

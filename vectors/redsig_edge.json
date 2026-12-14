@@ -1,0 +1,290 @@
+[
+  {
+    "protocol": "sapling",
+    "kind": "SaplingSpendAuth/None",
+    "vk": "fb6b87fe8d9a748afe07b808146a7804a1d71b513bfa076634b3805ebc13c052",
+    "sig": "cf289e7a3b6cc9875a762a1860734beb7979ecb60438bba1aacf4ab7b171b43024acb120cd0c1122d27fba17d495f0148d50cdc46724da364f6b98626c2d7b09",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingSpendAuth/SNonCanonical",
+    "vk": "3b7d0d27a97e87063d82fb553b0f03bd9a8e4f6fa09a89f1a0ce7f03d213d229",
+    "sig": "86d5d1c6b24a556b4d9759b8f3bcd49499ea39bcfbdbe8b7620d2a395ac67f61523d0453552a8c854b00dfa31126be7fd7f9b693d50b4b6bcd6b010e4f3c7515",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": false
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingSpendAuth/TorsionVk(1)",
+    "vk": "adab056c35a5daf243ee04dfc0b87ff398e8318f20c48c859e99a16f2b8b2168",
+    "sig": "a99756fd082f9f35b63b87207f9a29f92c24121cf82ff5fdcf2ab8dd4cc26eb712e4bfd3531fc91ff7c8c043be70f336ea973a8b208ed14ca08769aad6f4fc00",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingSpendAuth/TorsionR(1)",
+    "vk": "1884d8c3576c58149b3a284a3f72ea27ba46ae4bd83f2c162b4625d7e01c018b",
+    "sig": "513ed09aae7fe1a88188d5b5da15cd4570d2d7439ee8b93977423910217857c6b2047781707230ef56269557019cd66634c154f4a1e37a5d2818c3d43200cb0d",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingSpendAuth/TorsionVk(2)",
+    "vk": "f5c68fc9284d2b341408bb5a968a4b222a66f71cdd0f04d856b0ee2f024d81ef",
+    "sig": "2a8578548794d271c220bebaa7339ba4257ecc2cfcb0282434663b6dfb52a7a9ecbe0ea27d907a9b1957e3676cf35bce681fb45b46cb9ab654e62a7782ab5f08",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingSpendAuth/TorsionR(2)",
+    "vk": "5c027608dc10e7fc4eaaf2c01fa206ac523829809312807d4d529bbd0ec48509",
+    "sig": "af7191c7b8590fcd1e7a6d8874c61cf96cef849a56f5a463935e9b0e67896b6438779f8241d387ca2fb5e33dd577b225a4b7b2ec94f64cc14cd81287ee0b240c",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingSpendAuth/TorsionVk(3)",
+    "vk": "65df146d9c22af2fce1aafe5a1a5aab850c5f955f9101b9ebc003298efd28073",
+    "sig": "456ea05f612d4ec025d74259cc338af5a9d013ab5d5337d91b99790ddc8c0773246a620062d308d3fba6e135982e05d8f3f343d454a907dfb6cd287cdfe16f0d",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingSpendAuth/TorsionR(3)",
+    "vk": "e3d605a58859020862cf5b0329acf07831c75080281f5bda97e70a5bc7b8bd16",
+    "sig": "fcdf1a33248f5a45603c44cd732fdc1f717ef91aa11cc6fab381355c2e1591b03bcad86e4148577f62b37fae868806d30c750db936fbc9322298377302532f02",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingSpendAuth/TorsionVk(4)",
+    "vk": "501bced540d9a3152bde74f661b07e26a6fc2176b814ba3e02df822e39e54c47",
+    "sig": "7e51cbeedd14c50a17b7ffb34f6d18306eaac394ef985a8ff180ab3ca73e2a4ea72c6845baac52edc0b428d0ff8e2bb74b1629c4a87f66b43541c075f3ae8e0b",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingSpendAuth/TorsionR(4)",
+    "vk": "6b3ffa99832a23f5605a2703bfef068e1f6987cc74a8fb8e76ada51e343c0cbb",
+    "sig": "00b7fb4a54e485a56e9252af4417079a09f1ebb5590ecd54bc990ef61cc1891805c3a12b46454efbd58d6b2fa2410366d889b24dc76f59d7630e5bc24974a904",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingSpendAuth/TorsionVk(5)",
+    "vk": "023d4cfe316af5571d0f4840151198a4df40493f3799fd5a8b66a176345e47ac",
+    "sig": "c86b544eea77f2e31e4247a7424bec879b8c185b4cc302f697c451e1fe1a9271d8a0df6b23f53f0ef0fba473a887a2b88d42ce475ff17a97e212ec6aa9fe2501",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingSpendAuth/TorsionR(5)",
+    "vk": "e787b759d8e25920f7c7735aff5b71ca40b282fbd8412a8aeb1765a0ae1f54c0",
+    "sig": "c8e41cab04dea2f7681ed9ce086205c793f09cf005ce6f1be086cd2cbb1efceb58cb50c7a11203d5fde96f42335b453ceb910cceec6d46656c9cb5c33860fe04",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingSpendAuth/TorsionVk(6)",
+    "vk": "44d40875ee8b3d9c92d18ca424bfe35149f3341678f318c032ed5b0cf7e6a1d3",
+    "sig": "54abea540ba9e8256d204fbf7eb4cfe4a4b40828a0791acd969d9a05f4b53a200603c39f5b49afa6b048fed4e8e7c3027e707c6aff3267e5d2c1c1bebf436900",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingSpendAuth/TorsionR(6)",
+    "vk": "c6091ddae4a132fd9957b39f253564dc85b09e2fad2df08639945a9476e9f995",
+    "sig": "18da177c3d288c47dc316833a935e18bdf2feea86dba24d62859942034269b8834bceb852fd80e07a082f89a213e3469d71ce7c4e6d0cd2e39847517f64ad90d",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingSpendAuth/TorsionVk(7)",
+    "vk": "8b9ba601f63c04379d5f81399d8121965fc8ec3eca8f30bbe0d52c2bc472c773",
+    "sig": "056cd9f1d54d2f325b660721240d9c2996f9430478d758560e036cf9aa94aba4164463b64d144d023d7813fde7773abc3ac6fdfbe007c896bde0b9e94c1e4c0d",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingSpendAuth/TorsionR(7)",
+    "vk": "b78fb446eb6afbc4de4f896c01bd91ba15882bc4df029f5e88a4916b3eccb665",
+    "sig": "6097b1bbc9e3b8e90a4c539c3107305e886f9605c7610e6b3486543d6bc04aacd26ce2d7fa26f3da36f69b33cdd3f61726e3f4a230c3003999941a610bafb705",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingBinding/None",
+    "vk": "fdaa9f76c20f82cb7f619792e8a95dfdd9de5e00c56aa1797c59894e896a1e92",
+    "sig": "e93afa228cfce97d9ef8471a47bb1ee9c5d722c0dbf1f106a8c1554ad1189cb7945c7d1c4eb86dbb4cf4094ff8b5014569af0faeb9fc2b8cacb813c9490ee702",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingBinding/SNonCanonical",
+    "vk": "53dca347c2fb0bafc159ea373fe86b2f976b84cf0d523d7000a4cb614937bb32",
+    "sig": "8f8fe478f10de0c4eac689094c3afad1ca7dfebd82ed86f083a3b96f4236452201bdb90572b7982b5abd7ff878e4b0ee7dfeea3a0484434e1db0df46eb2f3c1b",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": false
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingBinding/TorsionVk(1)",
+    "vk": "652bac64f340d04c278422b461288aee5b18e72cd4e64c469a73b1645e2d909f",
+    "sig": "129c5d0d04d7f166dc4a4dc335b6776d80832bfbd78fee4fdc69e4b4836434db9580f78a39d64c7d31d311144ed1d66de73ebdf7fa1ad5219bb81b3a88ed490b",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingBinding/TorsionR(1)",
+    "vk": "9eb1dfbba16ee14e7a1414c7c24bd25de5b3b14ed8be479e2ee01cdf8f6c9010",
+    "sig": "88809cca9466f4b957b51e55b7d896f220d63dea201a42273009e0d76643a7cdf86358163bf52af54c3ea66b3367e68a3de23d790895901636884abe75068500",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingBinding/TorsionVk(2)",
+    "vk": "f446f2f0c7d2c65e5fa9922c7624b2d52e986faa8cb4277b81f841dbc40adb68",
+    "sig": "e0a657e2e926e35694f0b76675d9dfbcb51f87864f927748e3e32ec0f28bb2457fa8b82a4e76088b8607aa389d948ea1e1015ec5ad68ad5b0ddf4491ca975709",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingBinding/TorsionR(2)",
+    "vk": "8dd46fb271a20b7e080159573ea2b22b7c7451aa965be9cf3be27eabd495d0cf",
+    "sig": "9a1b33380d6df1b1514252c9b66e3fa90b973ccff550059f860cf6de250a0be5720bb74fd4774a1cc5f2bea06ea44a70f496e94a3321ddb73f803a1b3cd89e00",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingBinding/TorsionVk(3)",
+    "vk": "645db13cb20dcdb91ac5c2b3db3be9c4710f8055425d150bdaf3356c737ea408",
+    "sig": "cc1c6fcd9876e898356091d7a1b225c04c09309b577ca61eb93cae780ddb1e6a9e1256d207d31fb46bc70443124e27841a640f269747f6adeb33580eaa63cf0d",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingBinding/TorsionR(3)",
+    "vk": "d72f57312899aeac56d9b74bddf7fdcc49d06a2ed0b79426421066d1e9529eaf",
+    "sig": "83a64963e3e93b658e4166cca67cb5a464ec621695314b71af7e04e1b89da6b611b457d9adf2003725ba31c9b1a854b432e7cb75fcb85473b66539399158bb0b",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingBinding/TorsionVk(4)",
+    "vk": "f51d9503093d5443d8a87d5a336c42c18778a2f4cbc90e77ae322ddcadbcf6f1",
+    "sig": "ec1932776f07a48c31465bcf573c367b418ce5682e3f9b6f446db5bb6cf7cf036f501e5b19d7765e6567d3487755cb8ca8163b07785aa5d0d6a448c7ad9d190d",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingBinding/TorsionR(4)",
+    "vk": "2c3d09030f183274f0968aab80c2a896e81d16faa91c3c36fc43c8b8c08ded2a",
+    "sig": "b13b5a807c2cca41c0e36fd9082dd8250a4bc143cb3cab6819f235946dcb95e0968e772d3261980ee5086f919a5925a7993edbdf4b8b9c20bc1344c58bcb9e07",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingBinding/TorsionVk(5)",
+    "vk": "2cefe20e74357df63b957d34090ac4eafb4dd21d408f8535a29ba6fc271e4dcb",
+    "sig": "60ba181f684be81ae8f24be68470775b6bf26969df16f4758316762e13784e5528df5e8cf5ac0847530f9a851e6a47f1341bf56990eaa46f4a4a1adb88c94304",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingBinding/TorsionR(5)",
+    "vk": "81666d68cfab68e99022ea89fef25af5584e74a994927b59634e1321e779aba5",
+    "sig": "3f66ecd7b27c9f344b7008e8d5885f2b80b79cc0e626cb048732d38033fac16cd5fc7fce7a0aee7b257fa4299140e66e497453ca5e22b729fd48d3e1e4ebd508",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingBinding/TorsionVk(6)",
+    "vk": "45d762a32665c4332ddcb002d93f99abdd85c0c19674892881ec2c98dcbfcf0a",
+    "sig": "48935cc9e620b2170405c3110fb0fd51336be58ac205d99899be583cd404f0ecd57444747fa214e5df94d964a9281b7fe66efe3602f0949e0986a3307e4b3a0d",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingBinding/TorsionR(6)",
+    "vk": "f0384e98629104e4f120c32c1736bc582cb4e13ccc06a7434d2d7f6c8f19a768",
+    "sig": "49dc6e20cde1abaf214f509229d1f542dd60f886a99869ea330f53f981b611223afad0f8d7c4444caee8676e0628e09368556aa49c4f5f6a70ad86f39cc4e00d",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingBinding/TorsionVk(7)",
+    "vk": "57527c231185a1f9787bdd6130c9540f5e770479f8ace682ddc8b03d1212fc94",
+    "sig": "a3e4f961c428a6eef65d3b4464393fa2bf2388753d2682c14fa5ebe0ddb821df13e8bcf86903227b6aea8b31d6d0a7d0e245af88660a087e89a85fa3ceab1e0e",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "sapling",
+    "kind": "SaplingBinding/TorsionR(7)",
+    "vk": "38a1e5b891c2473862bea9391575f152a6cc86b0d9306e5167f94238ac0042e2",
+    "sig": "a20e8e087228a81f4e8f463ee3354ed0a339935351cbe525e7b50831c192becc503cdafae567a2827503f264224e4d14d7d57f3806bda80aa03d5cf30eda6b0e",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "orchard",
+    "kind": "OrchardSpendAuth/None",
+    "vk": "70c77ee894e401c34bdafa952f56c517ca7376a97a4280cb8bd674d0c7a0413d",
+    "sig": "456a70e7e7ffbe9e12e5bcbc2eace3fa4151b33e5d131e2a64882f850bc18302d5f655f0fc26901056aba281aa3d7189839aeec63fa729a61c0e02458551b533",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "orchard",
+    "kind": "OrchardSpendAuth/SNonCanonical",
+    "vk": "8a5f130992e149f7cfea5078f339369f2f5729a7e0e6034ca7c488f560176595",
+    "sig": "5ca3c95b06fd6b4e622aa234847005085583e817af5fc85706dbbbed18b4171dccef3405000555a719a4c3cc481ed33fa592857690a81d531a20990cd806b943",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": false
+  },
+  {
+    "protocol": "orchard",
+    "kind": "OrchardBinding/None",
+    "vk": "c9bb09f869ef1fa4f39d59ec7797c1bba584c8361e2792715928e31df8b3c5a5",
+    "sig": "e1b6913915cd81746f767d063726bf528304bd62aeef5b668cd7dd2c0a02bb18ce30761215ccec5f6daa25b3d1a1d337a4784a0296aa0c33f41ed32840cf5e0a",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": true
+  },
+  {
+    "protocol": "orchard",
+    "kind": "OrchardBinding/SNonCanonical",
+    "vk": "075003bc536f93022bfcc86ea9b29139552cf220d403194fe031e26a1680d911",
+    "sig": "214da1cbdf387b43801b1245249ba345a616b6d708d310fe2431b1fc525a900ded7e1a29396b85981f9c316e4ae9558844534f827d25373f617facc21e077777",
+    "msg": "7a636173682d63727970746f2d66757a7a207465737420766563746f72",
+    "single_ok": false
+  }
+]
